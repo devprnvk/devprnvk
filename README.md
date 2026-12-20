@@ -5,17 +5,23 @@
 
 🚀 What I'm Working On
 
-• Enterprise Agentic AI & MCP: Designing multi-step AI agents, custom MCP servers, and tailored prompt/skill architectures using IBM watsonx Orchestrate and IBM Bob (IBM i & Z)—integrating directly with ServiceNow, Microsoft Outlook/Graph API, and Slack.
-• Production LLM & Vision Deployment: Architecting containerized Python / FastAPI microservices, sizing GPU/cloud infrastructure, and deploying 120B open-source GPT models on AWS (achieving 95% accuracy in production-style enterprise email classification).
-• Computer Vision & Synthetic Data: Training large-scale vision models in IBM Maximo Visual Inspection, working with open-source foundation models (SAM 3.1, Laya), and generating local synthetic video/image datasets on Apple Silicon using Wan 2.2.
-• Real-Time Streaming & Integrations: Building event-driven data pipelines with Confluent Kafka and Apache Flink, and wiring cross-platform enterprise apps via REST APIs, Microsoft Graph API, WebSockets, and webhooks.
+### Enterprise Agentic AI & MCP: 
+- Designing multi-step AI agents, custom MCP servers, and tailored prompt/skill architectures using IBM watsonx Orchestrate and IBM Bob (IBM i & Z)—integrating directly with ServiceNow, Microsoft Outlook/Graph API, and Slack.
+
+### Production LLM & Vision Deployment: 
+- Architecting containerized Python / FastAPI microservices, sizing GPU/cloud infrastructure, and deploying 120B open-source GPT models on AWS (achieving 95% accuracy in production-style enterprise email classification).
+
+### Computer Vision & Synthetic Data: 
+- Training large-scale vision models in IBM Maximo Visual Inspection, working with open-source foundation models (SAM 3.1, Laya), and generating local synthetic video/image datasets on Apple MPS with ComfyUI using Wan 2.2 (Learned to modify VAE, encoders, decoders, Lora quantization, algorithms, diffusion models)
+
+### Real-Time Streaming & Integrations: 
+- Building event-driven data pipelines with Confluent Kafka and Apache Flink, and wiring cross-platform enterprise apps via REST APIs, Microsoft Graph API, WebSockets, and webhooks.
 
 🛠️ Core Tech Stack
-
-• AI & Agents: IBM watsonx Orchestrate, Model Context Protocol (MCP), IBM Maximo Visual Inspection, PyTorch, Hugging Face, SAM 3.1, Wan 2.2, Prompt & Context Engineering
-• Backend & Streaming: Python, FastAPI, Confluent Kafka, Apache Flink, REST APIs, WebSockets, Webhooks, Microsoft Graph API
-• Cloud & Infrastructure: AWS, Docker, Linux, Microservices Architecture, Model Inferencing & Infrastructure Sizing, Network/Port Security
-• Enterprise Integrations: ServiceNow, Microsoft 365 / Outlook, Slack, IBM i & Z
+- AI & Agents: IBM watsonx Orchestrate, Model Context Protocol (MCP), IBM Maximo Visual Inspection, PyTorch, Hugging Face, SAM 3.1, Wan 2.2, Prompt & Context Engineering
+- Backend & Streaming: Python, FastAPI, Confluent Kafka, Apache Flink, REST APIs, WebSockets, Webhooks, Microsoft Graph API
+- Cloud & Infrastructure: AWS, Docker, Linux, Microservices Architecture, Model Inferencing & Infrastructure Sizing, Network/Port Security
+- Enterprise Integrations: ServiceNow, Microsoft 365 / Outlook, Slack, IBM i & Z
 
 <div id="header" align="center">
 
