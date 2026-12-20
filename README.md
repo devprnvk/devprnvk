@@ -3,8 +3,7 @@
 ## AI Forward Deployed Engineer | Founding Engineer 
 
 <div id="header" align="center">
-<!--   <img src="https://media.giphy.com/media/MYI6NK4JOGpOzOriEg/giphy.gif" width="300"/> -->
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXE2M2d6a25ybG5jZTRzdm04ZW9iZ2QyNTAyNm5xemo5aHhyM2p6eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif" width="450"/> 
+
 </div>
 
 ### Skills
@@ -52,7 +51,8 @@
 - 👯 I’m looking to collaborate on engineering projects with big potential in cloud computing, consulting, and engineering space.
 - ⚡ Fun fact: I started coding at the age of 12 using Lua to develop high-quality video games with 150,000 visits on Roblox Studio
   
-
+<!--   <img src="https://media.giphy.com/media/MYI6NK4JOGpOzOriEg/giphy.gif" width="300"/> -->
+  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXE2M2d6a25ybG5jZTRzdm04ZW9iZ2QyNTAyNm5xemo5aHhyM2p6eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif" width="450"/> 
 <!--
 **devprnvk/devprnvk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
