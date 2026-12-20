@@ -2,6 +2,21 @@
 
 ## AI Engineer | Forward Deployments | Founding Engineer 
 
+
+🚀 What I'm Working On
+
+• Enterprise Agentic AI & MCP: Designing multi-step AI agents, custom MCP servers, and tailored prompt/skill architectures using IBM watsonx Orchestrate and IBM Bob (IBM i & Z)—integrating directly with ServiceNow, Microsoft Outlook/Graph API, and Slack.
+• Production LLM & Vision Deployment: Architecting containerized Python / FastAPI microservices, sizing GPU/cloud infrastructure, and deploying 120B open-source GPT models on AWS (achieving 95% accuracy in production-style enterprise email classification).
+• Computer Vision & Synthetic Data: Training large-scale vision models in IBM Maximo Visual Inspection, working with open-source foundation models (SAM 3.1, Laya), and generating local synthetic video/image datasets on Apple Silicon using Wan 2.2.
+• Real-Time Streaming & Integrations: Building event-driven data pipelines with Confluent Kafka and Apache Flink, and wiring cross-platform enterprise apps via REST APIs, Microsoft Graph API, WebSockets, and webhooks.
+
+🛠️ Core Tech Stack
+
+• AI & Agents: IBM watsonx Orchestrate, Model Context Protocol (MCP), IBM Maximo Visual Inspection, PyTorch, Hugging Face, SAM 3.1, Wan 2.2, Prompt & Context Engineering
+• Backend & Streaming: Python, FastAPI, Confluent Kafka, Apache Flink, REST APIs, WebSockets, Webhooks, Microsoft Graph API
+• Cloud & Infrastructure: AWS, Docker, Linux, Microservices Architecture, Model Inferencing & Infrastructure Sizing, Network/Port Security
+• Enterprise Integrations: ServiceNow, Microsoft 365 / Outlook, Slack, IBM i & Z
+
 <div id="header" align="center">
 
 </div>
@@ -46,10 +61,7 @@
 <p align="left"> <a href="https://www.github.com/devprnvk" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a>
 <a href="https://www.linkedin.com/in/pranav-kale-ai/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
 
-- 🔭 I’m currently working on AI prediction apps, software development, and building an e-commerce website.
-- 🌱 I’m currently learning model deployment principles and data science tools useful for creating robust AI/MLprograms.
-- 👯 I’m looking to collaborate on engineering projects with big potential in cloud computing, consulting, and engineering space.
-- ⚡ Fun fact: I started coding at the age of 12 using Lua to develop high-quality video games with 150,000 visits on Roblox Studio
+I build and deploy end-to-end agentic AI systems, real-time data pipelines, and production microservices for enterprise environments. My work bridges forward-deployed solution engineering and core AI infrastructure—taking models from local synthetic data generation and fine-tuning through containerized, high-accuracy cloud deployments.
   
 <!--   <img src="https://media.giphy.com/media/MYI6NK4JOGpOzOriEg/giphy.gif" width="300"/> -->
   <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXE2M2d6a25ybG5jZTRzdm04ZW9iZ2QyNTAyNm5xemo5aHhyM2p6eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif" width="450"/> 
